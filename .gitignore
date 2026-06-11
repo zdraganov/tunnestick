@@ -1,0 +1,8 @@
+# Local music library — playlist and downloaded MP3s
+library/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
